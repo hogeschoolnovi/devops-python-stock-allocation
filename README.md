@@ -167,3 +167,7 @@ Noteer onderaan `main.py` als commentaar kort je antwoorden.
 | `ModuleNotFoundError` | Controleer of je de terminal hebt geopend in de map met `main.py`, `data.py` en de tests. |
 | De verwachte en werkelijke resultaten verschillen | Controleer de prioriteitsvolgorde, de afwijzingsreden en de resterende voorraad na iedere bestelling. |
 | Dezelfde functie geeft bij een tweede aanroep andere resultaten | Controleer of je de oorspronkelijke lijst of de dictionaries daarin aanpast. |
+
+## Uitwerkingen
+
+Bekijk de volledige implementatie in [main.py](main.py) en de uitleg per challenge in [UITWERKING.md](UITWERKING.md).

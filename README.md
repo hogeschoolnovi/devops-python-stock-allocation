@@ -1,10 +1,14 @@
 # Opdrachtbeschrijving
 
+<img src="assets/ctrl-alt-bestel.png" alt="Logo van Ctrl Alt Bestel" width="420">
+
 ## Inleiding
 
-Een webshop ontvangt de hele dag bestellingen. Soms willen meerdere klanten hetzelfde product bestellen, terwijl er niet genoeg voorraad is voor iedereen. De webshop moet daarom bepalen welke bestellingen als eerste worden verwerkt en ervoor zorgen dat dezelfde voorraad niet twee keer wordt toegewezen.
+Bij **Ctrl Alt Bestel** kun je terecht voor toetsenborden, muizen, headsets en andere onmisbare computeraccessoires. Sinds de webshop een succesvolle kortingsactie heeft georganiseerd, stromen de bestellingen binnen. Helaas blijkt het voorraadbeheer iets minder succesvol: het laatste toetsenbord is inmiddels aan vier verschillende klanten verkocht.
 
-Jij gaat de logica achter dit proces bouwen. Je ontwerpt eerst een werkend algoritme, test het en onderzoekt vervolgens hoe je de verwerking sneller kunt maken met een andere datastructuur.
+De eigenaar, Harry, heeft jou ingeschakeld om orde op zaken te stellen. Bestellingen moeten op volgorde van prioriteit worden verwerkt, klanten mogen geen producten toegewezen krijgen die niet meer op voorraad zijn en het algoritme moet ook blijven presteren wanneer de webshop verder groeit.
+
+Aan jou de taak om een algoritme te ontwerpen, implementeren, testen en optimaliseren. Hopelijk voordat de volgende kortingsactie begint.
 
 Je hebt **65 minuten** voor deze opdracht. Je werkt met Python en een meegeleverde dataset; je hoeft geen API, database of extra libraries te installeren.
 
